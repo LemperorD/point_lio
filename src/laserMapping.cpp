@@ -1036,7 +1036,7 @@ int main(int argc, char ** argv)
 	  ss << std::put_time(std::localtime(&t), "%Y_%m_%d-%H_%M_%S");
 	  std::string str_time = ss.str();
 
-    string file_name = string("scans.pcd");
+    string file_name = string("scans_" + str_time + ".pcd");
     string all_points_dir(string(string(ROOT_DIR) + "PCD/") + file_name);
     pcl::PCDWriter pcd_writer;
     pcd_writer.writeBinary(all_points_dir, *pcl_wait_save);
